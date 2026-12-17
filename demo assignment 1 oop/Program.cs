@@ -16,6 +16,16 @@
             // 2. therre is a validation for the data
             // 3. any changes happens inside the class and not outside the class
             #endregion
+
+            #region question 2
+            //1. Create a DeliveryAddress struct with:
+             DeliveryAddress address = new DeliveryAddress("cairo", "5th ahly", 123);
+             DeliveryAddress copy = address;
+            copy.city = "alex";
+            copy.street = "6th october";
+            Console.WriteLine(address.GetFullAddress());
+            Console.WriteLine(copy.GetFullAddress());
+            #endregion
         }
     }
 }
